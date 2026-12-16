@@ -46,6 +46,12 @@ Apart from locally running these, you also want to set up Continuous Integration
 
   Code coverage measurement for Python.
 
+- [Sdistly](https://github.com/lockvy/Sdistly)
+  [✅ (pyproject.toml, sdistly.toml, setup.cfg, tox.ini)](https://github.com/lockvy/Sdistly#configuration)
+
+  Check whether a Python source distribution includes the files tracked in version control.
+  For setuptools projects, preview proposed changes to `MANIFEST.in` before applying them.
+
 ## Code Style
 
 Make sure feedback in PRs isn’t mostly about code style, but about actual content.
